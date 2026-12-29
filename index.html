@@ -424,11 +424,10 @@ body.pdfexport .cnum { opacity: 1 !important; }
     <div style="width:1px;background:#D8D8DC"></div>
     <div style="flex:1;display:flex;flex-direction:column;gap:22px">
       <div style="font-size:28px;font-weight:700;color:#1D1D1F">B. 問卷資料</div>
-      <div style="font-size:22px;color:#1D1D1F;line-height:1.55;font-weight:600">PLOS ONE 跨國調查　<span style="color:#0071E3">429 人</span></div>
-      <div style="font-size:21px;color:#86868B;line-height:1.5;margin-top:-14px">肯亞 139 · 法國 149 · 美國 141，跨境網購智慧機消費者</div>
       <div style="font-size:22px;color:#1D1D1F;line-height:1.55;font-weight:600">Zenodo 印尼 Apple 使用者　<span style="color:#0071E3">121 人</span></div>
       <div style="font-size:21px;color:#86868B;line-height:1.5;margin-top:-14px">Z 世代 71 人 · 前數位世代 50 人</div>
-      <div style="font-size:21px;color:#1D1D1F;line-height:1.55;background:#F5F5F7;border-radius:10px;padding:12px 16px;margin-top:6px">兩份問卷來自不同研究、不同樣本與調查背景，<b>分開分析</b>，不合併為同一份樣本。</div>
+      <div style="font-size:21px;color:#86868B;line-height:1.5">品牌涉入、社群壓力、YOLO 心態、購買行為、<br>刷卡借款意願，五點量表</div>
+      <div style="font-size:21px;color:#1D1D1F;line-height:1.55;background:#F5F5F7;border-radius:10px;padding:12px 16px;margin-top:6px">消費者端的分析全部來自這份 <b>Apple 使用者</b>問卷，與市場端資料分開解讀。</div>
     </div>
   </div>
 </section><section class="slide" id="slide4"><div class="leaf shape" data-mkey="top:TextBox 2" style="left:402.48px;top:93.98px;width:475.04px;height:64.62px;display:flex;"><div class="txt" style="justify-content:flex-start;white-space:pre-wrap;padding:0.00px 0.00px 0.00px 0.00px"><div class="para" style="text-align:center;line-height:1.2"><span style="font-size:53.33px;font-weight:700;color:#000000;font-family:'Noto Sans TC',sans-serif">價格，回不來了</span><span style="font-size:53.33px;font-weight:700;color:#000000;font-family:'Noto Sans TC',sans-serif">。</span></div></div></div>
@@ -473,7 +472,7 @@ body.pdfexport .cnum { opacity: 1 !important; }
       <div class="kn-side-head">iPhone 年營收</div>
       <div class="kn-side-desc">總營收的 53.1%</div>
     </div>
-    <div style="flex:1.9;height:100%;position:relative" id="wrapDonut"><canvas id="chDonut" style="width:100%;height:100%;display:block"></canvas></div>
+    <div style="flex:1.9;height:100%;position:relative;min-width:0" id="wrapDonut"><canvas id="chDonut" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas></div>
     <div class="kn-side right" style="flex:0.8">
       <div class="kn-side-num" style="color:#5E5CE6">+13.0%</div>
       <div class="kn-side-head">Services 年增長</div>
@@ -515,25 +514,6 @@ body.pdfexport .cnum { opacity: 1 !important; }
   <div class="kn-cinema">
     <h2 style="transform:translateX(36px)">就。愛。買。</h2>
   </div>
-</section><section class="slide kn" id="kCI">
-  <div class="kn-title">貸，也想買。</div>
-  <div style="position:absolute;left:70px;right:70px;top:190px;bottom:170px;display:flex;align-items:center;gap:48px">
-    <div class="kn-side left" style="flex:1">
-      <div class="kn-side-num">≥3.0</div>
-      <div class="kn-side-head">想要的定義</div>
-      <div class="kn-side-desc">PIT 五題平均<br>達中立值以上</div>
-    </div>
-    <div style="flex:1.3;text-align:center;display:flex;flex-direction:column;align-items:center">
-      <div class="kn-bignum" style="font-size:180px;color:#0071E3"><span class="cnum" data-target="59" data-dur="1300">0</span><span class="kn-unit">%</span></div>
-      <div style="font-size:21px;color:#86868B;margin-top:56px;font-variant-numeric:tabular-nums">253 / 429　·　購買意願期望值 E(X) ≈ 3.0</div>
-    </div>
-    <div class="kn-side right" style="flex:1">
-      <div class="kn-side-num">3.38</div>
-      <div class="kn-side-head">預算感知</div>
-      <div class="kn-side-desc">BGT 構面平均<br>高於中立值 3.0</div>
-    </div>
-  </div>
-  <div class="kn-statline" style="font-size:20px">受訪者為近期透過跨境網購購買智慧型手機的消費者，並非 Apple 使用者專屬樣本</div>
 </section><section class="slide kn" id="kWelch">
   <div class="kn-title">Z 世代，真的不一樣。</div>
   <div class="kn-chart" id="wrapWelch"><canvas id="chWelch" style="width:100%;height:100%;display:block"></canvas></div>
@@ -553,11 +533,7 @@ body.pdfexport .cnum { opacity: 1 !important; }
       <div style="font-size:20px;color:#AEAEB2;margin-top:8px">0 / 50 人</div>
     </div>
   </div>
-  <div class="kn-statline" style="top:560px">P(願意借款｜Z 世代) = 29.6%　·　P(願意借款｜前數位) = 0%<br>若兩世代比例相同，50 人全不借的機率僅約 0.007%</div>
-</section><section class="slide kn" id="kAnova">
-  <div class="kn-title">差距，其實很小。</div>
-  <div class="kn-chart" id="wrapAnova"><canvas id="chAnova" style="width:100%;height:100%;display:block"></canvas></div>
-  <div class="kn-statline">三國平均 2.86–3.08　·　最大差距僅 0.22 分　·　誤差線 ±1 SD</div>
+  <div class="kn-statline" style="top:560px">P(願意借款｜Z 世代) = 29.6%　·　P(願意借款｜前數位) = 0%<br>若兩世代比例相同：期望值 8.7 人 vs 實際 0 人　·　全不借的機率僅約 0.007%</div>
 </section><section class="slide kn" id="kRegress">
   <div class="kn-title">壓力越大，買得越多。</div>
   <div class="kn-chart" id="wrapRegress"><canvas id="chRegress" style="width:100%;height:100%;display:block"></canvas></div>
@@ -585,7 +561,7 @@ body.pdfexport .cnum { opacity: 1 !important; }
       <div style="font-size:26px;font-weight:700;color:#86868B">研究限制</div>
       <div style="font-size:21px;color:#86868B;line-height:1.6">樣本數有限，且皆非機率抽樣。</div>
       <div style="font-size:21px;color:#86868B;line-height:1.6">橫斷面資料，無法推論因果關係。</div>
-      <div style="font-size:21px;color:#86868B;line-height:1.6">兩份問卷族群不同，分析始終分開進行。</div>
+      <div style="font-size:21px;color:#86868B;line-height:1.6">問卷樣本集中於印尼，無法代表全球 Apple 使用者。</div>
       <div style="font-size:21px;color:#86868B;line-height:1.6">市場估計值並非 Apple 官方銷量。</div>
     </div>
   </div>
@@ -659,7 +635,6 @@ body.pdfexport .cnum { opacity: 1 !important; }
     </div>
     <div style="flex:1">
       <div style="margin-bottom:16px"><b>Counterpoint Research</b>（2023–2025 季度系列）. <i>Global Smartphone Shipments Market Share by Brand, Quarterly</i><br><a href="https://counterpointresearch.com/en/insights/global-smartphone-share" style="color:#0071E3;text-decoration:none">counterpointresearch.com/global-smartphone-share</a></div>
-      <div style="margin-bottom:16px"><b>N'da, Ge, Ren &amp; Wang</b> (2023). <i>Perception of the purchase budget and purchase intention in smartphone selling industry</i>. PLoS ONE 18(7)<br><a href="https://doi.org/10.1371/journal.pone.0279575" style="color:#0071E3;text-decoration:none">doi.org/10.1371/journal.pone.0279575</a></div>
       <div style="margin-bottom:16px"><b>Saputra et al.</b> (2025). <i>Digital Consumer Behavior between Digital and Pre-Digital Generation in Purchasing Apple Products</i>. Zenodo<br><a href="https://doi.org/10.5281/zenodo.15362906" style="color:#0071E3;text-decoration:none">doi.org/10.5281/zenodo.15362906</a></div>
       <div><b>Levin &amp; Lowitz, CIRP</b> (2024). <i>Newest iPhones Continue to Underperform：美國 iPhone 機型銷售組合估計</i><br><a href="https://cirpapple.substack.com/p/newest-iphones-continue-to-underperform" style="color:#0071E3;text-decoration:none">cirpapple.substack.com</a></div>
     </div>
@@ -667,7 +642,7 @@ body.pdfexport .cnum { opacity: 1 !important; }
   <div style="position:absolute;left:96px;right:96px;bottom:44px;font-size:20px;color:#86868B">統計學（一）期末報告　·　第 16 組</div>
 </section>
 </div></div>
-<div id="hud"><span id="cur">1</span> / 25</div>
+<div id="hud"><span id="cur">1</span> / 23</div>
 <div id="hint">← → 切換 · F 全螢幕 · R 重播 · B 總覽 · T 隱藏</div>
 <script>
 /**
@@ -1091,7 +1066,7 @@ window.ANALYSIS_DATA = {"hist": {"PIT": {"edges": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5,
     1: ['morph', 1250],  // blank -> cover (morph slow, original design)
     2: ['fade', 500],    // cover -> Team Cook
     3: ['morph', 850],   // Team Cook -> collage (original cover choreography, via ghost leaves)
-    20: ['cut', 0],      // conclusion -> one more thing (cut, original design)
+    18: ['cut', 0],      // conclusion -> one more thing (cut, original design)
   };
   const EASE = 'cubic-bezier(0.4, 0, 0.2, 1)';
   const EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';
@@ -1459,7 +1434,7 @@ window.ANALYSIS_DATA = {"hist": {"PIT": {"edges": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5,
 
 
   /* ---------- kClose staged reveal (page 19) ---------- */
-  const KC_IDX = 21; // kClose position in slide order
+  const KC_IDX = 19; // kClose position in slide order
   let kcRevealed = false;
   function kcReset() {
     kcRevealed = false;
@@ -1680,6 +1655,19 @@ window.ANALYSIS_DATA = {"hist": {"PIT": {"edges": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5,
       if (st) st.style.marginTop = (-(p - 1) * 720) + 'px';
     }
   }
+
+  /* cover link: 進一步了解 opens the project page in a new tab;
+     stop propagation so the tap does not advance the deck */
+  document.querySelectorAll('#slide1 .leaf').forEach(leaf => {
+    if (!leaf.textContent.includes('進一步了解')) return;
+    leaf.style.cursor = 'pointer';
+    leaf.addEventListener('pointerdown', e => e.stopPropagation());
+    leaf.addEventListener('pointerup', e => e.stopPropagation());
+    leaf.addEventListener('click', e => {
+      e.stopPropagation();
+      window.open('https://l.nkust.uk/stat', '_blank', 'noopener');
+    });
+  });
 
   // deep-link for testing: #sN shows slide N instantly (no entrance)
   const hm = location.hash.match(/s(\d+)/i);
