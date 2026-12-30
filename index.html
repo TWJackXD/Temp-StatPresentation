@@ -490,7 +490,7 @@ body.pdfexport .cnum { opacity: 1 !important; }
 </section><section class="slide kn" id="kScatter">
   <div class="kn-title">貴，不代表賣不動。</div>
   <div class="kn-chart" id="wrapScatter"><canvas id="chScatterBig" style="width:100%;height:100%;display:block"></canvas></div>
-  <div class="kn-statline">r = +0.71　·　n = 7　·　排除 Pro Max 後 r = +0.55</div>
+  <div class="kn-statline">r = +0.71　·　n = 7　·　排除 Pro Max 後 r = +0.55<br>CIRP 2024 Q2 美國銷售組合　·　佔比為當季 iPhone 總銷量比例，故僅含當時在售機型</div>
 </section><section class="slide kn" id="kProMax">
   <div class="kn-title">最貴的，賣最多。</div>
   <div style="position:absolute;left:80px;right:60px;top:190px;bottom:110px;display:flex;align-items:center;gap:48px">
@@ -744,19 +744,29 @@ window.ANALYSIS_DATA = {"hist": {"PIT": {"edges": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5,
             meta.data.forEach((pt, i) => {
               const d = pts[i];
               if (!d) return;
-              // 15 Pro Max: label below-left; others above-right to avoid overlap
               // 首點（最低價）上方恰為趨勢線通過處，改置於點下方以免與虛線相鄰誤讀
               const above = d.y < 20 && i !== 0;
+              // 兩行標籤單位：上行機型、下行百分比；上方標籤模型在最頂，下方標籤模型貼點
               // 末點（22%）下方仍貼近趨勢線末端，加大下沉距離避開虛線
-              const dy = above ? -16 : (i === pts.length - 1 ? 44 : 24);
-              const ly = pt.y + dy;
+              const SHORT = { 'iPhone 15 Plus': '15+', 'iPhone 15 Pro': '15P', 'iPhone 15 Pro Max': '15PM' };
+              const name = SHORT[d.m] || d.m.replace('iPhone ', '');
+              const sink = (i === pts.length - 1) ? 14 : 0;
               ctx.textAlign = 'center';
+              ctx.textBaseline = 'middle';
               ctx.lineWidth = 5;
               ctx.lineJoin = 'round';
               ctx.strokeStyle = 'rgba(255,255,255,0.95)';
-              ctx.strokeText(d.y + '%', pt.x, ly);
+              // 文字中心與點的間距：點半徑 11 + 行高 24
+              const my = pt.y + (above ? -50 : 26 + sink);   // 機型行中心
+              const py = pt.y + (above ? -26 : 50 + sink);   // 百分比行中心
+              ctx.font = `700 20px ${FAM}`;
+              ctx.strokeText(name, pt.x, my);
+              ctx.fillStyle = '#1D1D1F';
+              ctx.fillText(name, pt.x, my);
+              ctx.font = `600 20px ${FAM}`;
+              ctx.strokeText(d.y + '%', pt.x, py);
               ctx.fillStyle = '#6E6E73';
-              ctx.fillText(d.y + '%', pt.x, ly);
+              ctx.fillText(d.y + '%', pt.x, py);
             });
             ctx.restore();
           },
